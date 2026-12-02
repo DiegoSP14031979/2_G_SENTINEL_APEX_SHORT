@@ -167,6 +167,13 @@
             "side": "SHORT",
             "pnl_eur": -45.0,
             "reason": "STOP_LOSS"
+        },
+        {
+            "timestamp": "2026-12-02 06:54:34 UTC",
+            "symbol": "^NDX",
+            "side": "SHORT",
+            "pnl_eur": -45.0,
+            "reason": "STOP_LOSS"
         }
     ],
     "metricas": {
