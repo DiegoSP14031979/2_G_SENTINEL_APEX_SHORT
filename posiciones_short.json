@@ -1,5 +1,5 @@
 {
-    "capital_libre": 3354.375,
+    "capital_libre": 3309.375,
     "slots_activos": [
         {
             "symbol": "^N225",
@@ -15,19 +15,6 @@
             "rsi": 26.6
         },
         {
-            "symbol": "^GDAXI",
-            "label": "DAX 40",
-            "side": "SHORT",
-            "entry_price": 25463.81,
-            "stop_loss": 25845.77,
-            "take_profit": 24216.1,
-            "timestamp": "2026-11-19 19:09:52 UTC",
-            "allocated_capital": 750.0,
-            "risk_allocated": 45.0,
-            "trigger_type": "LOCAL_WEAKNESS_COVER",
-            "rsi": 45.2
-        },
-        {
             "symbol": "^GSPC",
             "label": "S&P 500",
             "side": "SHORT",
@@ -41,10 +28,10 @@
             "rsi": 42.6
         }
     ],
-    "last_update": "2026-12-02 06:54:34 UTC",
+    "last_update": "2026-12-03 08:42:30 UTC",
     "macro_status": "WEAK_BEARISH",
     "decisiones_log": [
         "⚡ G-CORE ADAPTIVE ENGINE V4.1 // MACRO: WEAK_BEARISH | Factor Risk: 75% (33.75€)",
-        "❌ Cierre SL en SHORT ^NDX | PnL: -45.00 €"
+        "❌ Cierre SL en SHORT ^GDAXI | PnL: -45.00 €"
     ]
 }
