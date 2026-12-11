@@ -41,11 +41,12 @@
             "rsi": 43.8
         }
     ],
-    "last_update": "2026-12-10 07:22:02 UTC",
+    "last_update": "2026-12-11 00:30:41 UTC",
     "macro_status": "STRONG_BEARISH",
     "decisiones_log": [
         "⚡ G-CORE ADAPTIVE ENGINE V4.1 // MACRO: STRONG_BEARISH | Factor Risk: 100% (45.00€)",
         "🛡️ Break-Even activado para SHORT ^N225 a 60835.36",
-        "🛡️ Break-Even activado para SHORT ^GSPC a 7346.35"
+        "🛡️ Break-Even activado para SHORT ^GSPC a 7346.35",
+        "🛡️ Break-Even activado para SHORT ^NDX a 26929.23"
     ]
 }
