@@ -32,7 +32,7 @@
             "label": "Nasdaq 100",
             "side": "SHORT",
             "entry_price": 28088.52,
-            "stop_loss": 29284.3,
+            "stop_loss": 28509.85,
             "take_profit": 26294.84,
             "timestamp": "2026-12-24 15:27:02 UTC",
             "allocated_capital": 750.0,
@@ -54,10 +54,10 @@
             "rsi": 60.8
         }
     ],
-    "last_update": "2026-12-29 13:24:44 UTC",
+    "last_update": "2026-12-29 20:54:52 UTC",
     "macro_status": "BULLISH_TREND",
     "decisiones_log": [
         "⚡ G-CORE ADAPTIVE ENGINE V4.1 // MACRO: BULLISH_TREND | Factor Risk: 50% (22.50€)",
-        "🚀 TRIGGER SHORT: DAX 40 a 26482.36 | SL: 27143.11 | TP: 25491.24"
+        "🛡️ Break-Even activado para SHORT ^NDX a 28088.52"
     ]
 }
